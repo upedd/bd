@@ -1,0 +1,6 @@
+// Rouge oznacza znaki spoza ASCII (np. polskie litery w SQL) jako błąd składni
+// i podświetla je na czerwono. Wyświetlamy je jak zwykły tekst.
+.highlight .err {
+  color: inherit;
+  background-color: transparent;
+}
