@@ -1,0 +1,28 @@
+title: Notatki SQL (Oracle)
+description: Notatki i rozwiązania zadań z baz danych – Oracle SQL na schemacie demobld (EMP, DEPT).
+lang: pl
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+color_scheme: light
+search_enabled: true
+search:
+  heading_level: 3
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Do góry"
+footer_content: "Notatki do zajęć z baz danych."
+kramdown:
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
